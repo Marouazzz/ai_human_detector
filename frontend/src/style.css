@@ -1,0 +1,55 @@
+
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --yellow: #F9D923;
+  --cyan: #17B8E8;
+  --charcoal: #2D3135;
+  --red: #C0392B;
+  --offwhite: #E8ECEC;
+  --bg: #1a1d20;
+  --muted: #8a9ba8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--offwhite);
+  font-family: 'Space Mono', monospace;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--yellow);
+  border-radius: 0;
+}
+
+/* Selection */
+::selection {
+  background: var(--yellow);
+  color: var(--bg);
+}
+
+textarea::placeholder {
+  color: var(--muted);
+  opacity: 0.5;
+}
