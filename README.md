@@ -24,6 +24,7 @@ This repository contains a complete implementation of an AI detection system tha
 ## Model
 
 The pre-trained machine learning model used in this project is included in this repository. Please refer to the repository structure to locate the model files and documentation.
+https://github.com/ae-saouiqui/ai-text-detection
 
 ## Installation
 
