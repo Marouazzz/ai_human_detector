@@ -49,8 +49,12 @@ npm run start
 
 - `/src` - TypeScript source code
 - `/models` - Machine learning models
-- `/public` - Frontend assets
+- `/public` - Frontend 
 
+## Contributors 
+- https://github.com/ae-saouiqui
+- https://github.com/hajaryaz
+  
 ## Contributing
 
 Contributions are welcome. Please ensure all code follows the existing style guidelines and includes appropriate documentation.
